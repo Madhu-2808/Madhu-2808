@@ -1,21 +1,23 @@
 # Hi, I'm Madhulatha Atthina 👋
 
-🎓 B.Tech Graduate in Artificial Intelligence & Data Science
+🎓 B.Tech Graduate in Artificial Intelligence and Data Science
 
-💻 Aspiring Data Analyst | Python & SQL Enthusiast
+💻 Aspiring Data Analyst|python & SQL
 
-🌱 Currently learning Data Analytics, Python and Machine Learning.
+🌱 Learning Python, SQL, and Data Analytics.
 
-### 🛠️ Technical Skills
+## Technical Skills
 - Python
 - SQL
 - Excel
 - Power BI
-- HTML & CSS
-- Basic AI & Machine Learning
+- HTML
+- CSS
+- Artificial Intelligence
+- Machine Learning
 
-### 🎯 Career Goal
+## Career Goal
 To build practical projects and grow as a Data Professional.
 
-### 🔗 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/madhulatha-atthina-b079a22ab
+## Connect With Me
+[LinkedIn Profile](https://www.linkedin.com/in/madhulatha-atthina-b079a22ab)
